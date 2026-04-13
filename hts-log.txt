@@ -1,0 +1,26 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 14 Apr 2026 00:26:41 at http://localhost/Template1/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" http://localhost/Template1/ -O1 "C:\My Web Sites\Template1REV" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+00:26:48	Warning: 	file not stored in cache due to bogus state (incomplete type with OK (200), size 0): localhost/Template1/wp-admin/admin-post.php
+00:30:23	Error: 	"Bad Request" (400) at link localhost/Template1/wp-admin/admin-ajax.php (from localhost/Template1/)
+00:35:01	Error: 	"Not Found" (404) at link localhost/Template1/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/plugins/the-plus-addons-for-elementor-page-builder/assets/images/info-box/hexagon-shape.svg (from localhost/Template1/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/main/number-counter/plus-nc.css?ver=1776099796)
+00:35:01	Error: 	"Not Found" (404) at link localhost/Template1/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/plugins/the-plus-addons-for-elementor-page-builder/assets/images/info-box/pentagon-shape.svg (from localhost/Template1/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/main/number-counter/plus-nc.css?ver=1776099796)
+00:35:01	Error: 	"Not Found" (404) at link localhost/Template1/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/plugins/the-plus-addons-for-elementor-page-builder/assets/images/info-box/square-rotate.svg (from localhost/Template1/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/main/number-counter/plus-nc.css?ver=1776099796)
+00:35:01	Warning: 	Moved Permanently for localhost/Template1/?p=10
+00:35:01	Warning: 	File has moved from localhost/Template1/?p=10 to http://localhost/Template1/services/
+00:41:29	Warning: 	Moved Permanently for localhost/Template1/?p=403
+00:41:29	Warning: 	File has moved from localhost/Template1/?p=403 to http://localhost/Template1/pricing/
+00:41:29	Warning: 	Moved Permanently for localhost/Template1/?p=404
+00:41:29	Warning: 	File has moved from localhost/Template1/?p=404 to http://localhost/Template1/portofolio/
+00:41:29	Warning: 	Moved Permanently for localhost/Template1/?p=406
+00:41:29	Warning: 	File has moved from localhost/Template1/?p=406 to http://localhost/Template1/order/
+00:41:29	Warning: 	Moved Permanently for localhost/Template1/?p=405
+00:41:29	Warning: 	File has moved from localhost/Template1/?p=405 to http://localhost/Template1/kontak/
+
+HTTrack Website Copier/3.49-2 mirror complete in 14 minutes 48 seconds : 219 links scanned, 209 files written (25352298 bytes overall) [25701983 bytes received at 28943 bytes/sec], 3.0 requests per connection
+(4 errors, 11 warnings, 0 messages)
